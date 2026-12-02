@@ -1,0 +1,48 @@
+MAQUIPRO
+
+PARA ABRIRLO
+1. Descomprime el ZIP.
+2. Abre la carpeta MaquiPro_NUI en Visual Studio Code.
+3. Pulsa Go Live con Live Server y entra en Contratistas.
+4. Si necesitas la voz, prueba con Chrome y permite el micrófono.
+5. Para los gestos, activa la cámara y espera a que cargue el modelo.
+
+Necesitas Internet para descargar MediaPipe y su modelo.
+El servicio de voz también puede necesitar Internet.
+No lo abras con doble clic: usa localhost o una web con HTTPS.
+
+QUÉ SE HA COMPLETADO
+app.js: voz, cinco gestos obligatorios, permisos, cierre de sensores y estado simulado.
+Los HTML, styles.css, la imagen y la guía del profesor están sin modificar.
+No se han añadido el puño cerrado ni el visor 3D opcionales.
+Sus elementos originales siguen visibles en la plantilla.
+
+GESTOS
+Las direcciones se entienden según la imagen en espejo de la pantalla.
+Desliza la mano a la izquierda para abrir y a la derecha para cerrar.
+Mantén la mano abierta para iniciar carga.
+Acerca las dos manos en el centro hasta que se solapen para detener equipos.
+Dobla los otros dedos y levanta el pulgar para confirmar la última tarea pendiente.
+Si no hay tarea pendiente, la confirmación no añade un registro.
+Deja aproximadamente dos segundos entre gestos.
+
+ARCHIVOS PARA ENTREGAR
+La documentación editable está en entrega/Documentacion_MaquiPro.docx.
+La presentación está en:
+https://chatgpt.com/space/page_888a3a953c808191a65096e227191748
+Se puede descargar como PowerPoint desde su menú.
+
+FALTA COMPROBAR EN TU EQUIPO
+Las pruebas automáticas usan frases y puntos de manos simulados.
+Prueba la voz y los cinco gestos con cámara y micrófono reales.
+Completa la tabla de evaluación con aciertos, intentos y tiempo aproximado.
+Haz capturas del registro con comandos de voz, gestos y un caso de error.
+El PDF también pide comprobar la web en ordenador y móvil.
+No se han inventado resultados ni capturas.
+
+EXPLICACIÓN CORTA
+La voz nos devuelve un texto y lo comparamos con las órdenes admitidas.
+MediaPipe nos devuelve 21 puntos por mano. Comparamos posiciones y distancias.
+Todas las entradas llaman a executeAction para registrar la misma acción.
+Esperamos entre gestos para no repetir la orden en cada imagen de la cámara.
+Al apagar la cámara usamos stop en sus pistas.
